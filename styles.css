@@ -1,0 +1,61 @@
+html, body {
+    scroll-behavior: smooth;
+    margin: 0;
+}
+
+.container {
+    max-width: 500px;
+    z-index: 1;
+    margin-top: 80px;
+}
+
+.topbar {
+    position: fixed;
+    /* width: 100%; */
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+
+.topbar nav a:hover {
+    color: rgb(13, 134, 182);
+}
+
+.active-link {
+    color: rgb(13, 134, 182) !important;
+}
+
+.card {
+    box-shadow: 4px 4px 10px grey;
+    border-radius: 15px;
+}
+
+/* .card .two-cards:nth-child(2n) {
+    display: flex;
+} */
+
+
+[class*="reveal-"] {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal-1 {
+    transition: 1s;
+}
+
+.reveal-2 {
+    transition: 2s;
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+    /* transition: 3s; */
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+}
